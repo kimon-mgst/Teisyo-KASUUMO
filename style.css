@@ -262,39 +262,34 @@ MODAL
 
 .modal-content{
   position:relative;
-
-  width:90%;
-  max-width:900px;
-  max-height:90vh;
-
+  width:94%;
+  max-width:1100px;
+  max-height:95vh;
   overflow-y:auto;
-
   background:#fff;
   border-radius:16px;
-
   padding:30px;
-
   text-align:center;
 }
 
+/* CHARACTER MODAL IMAGE - PC */
+
 .modal-img{
   display:block;
-
   width:auto;
   max-width:100%;
-  max-height:40vh;
-
+  max-height:80vh;
+  object-fit:contain;
   margin:0 auto;
-
   opacity:0;
-  visibility:visible;
-
   transition:opacity .5s ease;
 }
 
 .modal-img.show{
   opacity:1;
 }
+
+
 .close{
   position:absolute;
   top:15px;
