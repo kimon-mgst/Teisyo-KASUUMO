@@ -403,15 +403,6 @@ function createProfileHTML(c) {
 
   return `
 
-    <div class="profile-row">
-      <span>学年</span>
-      <span>${c.profile.grade}</span>
-    </div>
-
-    <div class="profile-row">
-      <span>クラス</span>
-      <span>${c.profile.className}</span>
-    </div>
 
     <div class="profile-row">
       <span>ポジション</span>
